@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.DS_Store
+**/build/
+server/**/bin/
+server/**/obj/
+server/**/TestResults/
+*.keystore
+*.jks
+.env

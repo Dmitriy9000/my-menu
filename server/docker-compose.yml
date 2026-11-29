@@ -1,0 +1,15 @@
+# Local Postgres for development: dotnet run --project src/MyMenu.Backup
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: mymenu
+      POSTGRES_USER: mymenu
+      POSTGRES_PASSWORD: mymenu
+    ports:
+      - "5434:5432"
+    volumes:
+      - mymenu-backup-data:/var/lib/postgresql/data
+
+volumes:
+  mymenu-backup-data:

@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":7,"result":{"content":[{"type":"text","text":"{\n    \"ok\": false,\n    \"error\": {\n        \"code\": \"invalid_input\",\n        \"message\": \"Товар не найден\",\n        \"http_status\": 404,\n        \"retryable\": false\n    }\n}"}],"isError":false}}
